@@ -6,7 +6,7 @@
 
 
 
-###### Scrum Master: Pedro Catelli Quaranta Trindade Silva
+###### Scrum Master: Pedro Catelli Quaranta Trindade Silva<br>
 ###### Project Owner: Pedro Henrique Batista Nunes
 
 * 7 Como um secretário, para que eu possa disponibilizar informações sobre os processos, eu gostaria de cadastrar um novo processo(Pedro Oliveira);
