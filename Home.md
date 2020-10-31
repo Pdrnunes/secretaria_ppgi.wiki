@@ -13,9 +13,9 @@ Pontuação das Issues:<br>
 * 7(1 pt)
 * 10(2 pts)
 * 12(1 pt)
-<br>
-[7](https://github.com/EngSwCIC/secretaria_ppgi/issues/7)(Pedro Oliveira);<br>
-[10](https://github.com/EngSwCIC/secretaria_ppgi/issues/10)(Pedro Catelli);<br>
-[12](https://github.com/EngSwCIC/secretaria_ppgi/issues/12)(Pedro Nunes).
+
+[#7](https://github.com/EngSwCIC/secretaria_ppgi/issues/7) (Pedro Oliveira);<br>
+[#10](https://github.com/EngSwCIC/secretaria_ppgi/issues/10) (Pedro Catelli);<br>
+[#12](https://github.com/EngSwCIC/secretaria_ppgi/issues/12) (Pedro Nunes).
 
 
